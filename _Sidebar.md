@@ -1,4 +1,4 @@
-### [Home](https://github.com/RuleDomain/OpenSourceFinancials/wiki)
+### [Home](./)
 
 ### [Installation](https://github.com/RuleDomain/OpenSourceFinancials/wiki/Installation)
 
