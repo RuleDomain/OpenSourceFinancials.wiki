@@ -1,6 +1,6 @@
 ### Installation
 
-### Features
+### Modules
 
 ### Definitions
 
