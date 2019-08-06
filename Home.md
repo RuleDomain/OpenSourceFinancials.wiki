@@ -9,7 +9,7 @@ The first module to be developed will be Purchasing. More information can be fou
 
 ## Modules on the TODO list include:
 
-### Purchasing
+* Purchasing
 * Accounts Payable
 * Accounts Receivable.
 * Tax Reporting
