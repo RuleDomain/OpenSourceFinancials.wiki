@@ -1,4 +1,4 @@
-# Installation
+# Overview
 
 This is a Laravel project so the installation will generally follow Laravel conventions.
 
