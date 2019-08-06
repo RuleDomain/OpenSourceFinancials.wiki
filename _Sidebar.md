@@ -1,9 +1,9 @@
 ### [Home](./)
 
-### [Installation](https://github.com/RuleDomain/OpenSourceFinancials/wiki/Installation)
+### [Installation](./Installation)
 
-### [Modules](https://github.com/RuleDomain/OpenSourceFinancials/wiki/Modules)
-* [Purchasing](https://github.com/RuleDomain/OpenSourceFinancials/wiki/Purchasing)
+### [Modules](./Modules)
+* [Purchasing](./Purchasing)
 
 ### Definitions
 
