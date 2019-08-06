@@ -2,8 +2,9 @@
 
 ### [Installation](https://github.com/RuleDomain/OpenSourceFinancials/wiki/Installation)
 
-### Modules
+### [Modules](https://github.com/RuleDomain/OpenSourceFinancials/wiki/Modules)
 * [Purchasing](https://github.com/RuleDomain/OpenSourceFinancials/wiki/Purchasing)
+
 ### Definitions
 
 ### Database
