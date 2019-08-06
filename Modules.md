@@ -9,5 +9,11 @@ More information can be found in the [Purchasing Page](https://github.com/RuleDo
 **Status**: Not Started
 
 # Accounts Receivable.
+**Status**: Not Started
+
 # Tax Reporting
+**Status**: Not Started
+
 # General Ledger
+**Status**: Not Started
+
