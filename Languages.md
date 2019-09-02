@@ -4,4 +4,4 @@ The fallback language is `en-US` which you should leave "as is" so that it will 
 
 To change the language go to the `\config\app.php` file and change the `'locale'` property to your preferred language.
 
-(This configuration approach might change when I have a chance to look more closely at how I can better integrate the OSPOS configuration into the Laravel app.
+(Note: This configuration approach might change when I have a chance to look more closely at how I can better integrate the OSPOS configuration into the Laravel app.)
