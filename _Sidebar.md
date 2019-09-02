@@ -3,6 +3,7 @@
 ### [Installation](./Installation)
 
 ### [Modules](./Modules)
+* [Employees](./Employees)
 * [Purchasing](./Purchasing)
 
 ### Definitions
