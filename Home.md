@@ -1,13 +1,10 @@
-# About OpenSourceFinancials
+## About Open Source Financials
+
 OpenSourceFinancials is an open source Laravel based extension to OpenSourcePOS hosted at https://github.com/opensourcepos/opensourcepos
 
-This software implements GraphQL using Laravel Lighthouse
+The first module to be developed will be Purchasing.  More information can be found at the Wiki by [Purchasing](https://github.com/RuleDomain/OpenSourceFinancials/wiki/Purchasing)
 
-It also uses Vue.js with Apollo Vue as the user interface providing a much improved user experience.
-
-The first module to be developed will be Purchasing. More information can be found at the Wiki by Purchasing
-
-## Modules on the TODO list include:
+Modules on the TODO list include:
 
 * Purchasing
 * Accounts Payable
@@ -15,10 +12,31 @@ The first module to be developed will be Purchasing. More information can be fou
 * Tax Reporting
 * General Ledger
 
-This system will not be competing with the heavy hitters in the industry. It is intended to "get the job done" for small companies
+This system will not be competing with the heavy hitters in the industry.  It is intended to "get the job done" for small companies
 
-# Contributing
-Contributions are not being accepted at this time. But thanks for being interested. I will open it up for contributions once the first draft is working to my satisfaction.
 
-# License
-The OpenSourceFinancials is open-source software licensed under the MIT license. The Laravel is open-source software licensed under the MIT license.
+## Migration
+
+There will be few new tables introduced with the migration script, but this project's MINIMUM REQUIREMENT is that OPSPOS 3.3 or later be installed first.  See the installation instructions for more detail.
+
+
+## Future Technology
+
+Originally I was going to implement GraphQL and Vue.js right from the start. But after getting a feel for the learning curve and with the limited amount of time that I have, I decided that it would be best if I start with smaller bites of new technology.
+
+So the first draft with Purchasing is going to limit the new technology to just Laravel, BootStrap and SASS.  I will continue to build the schema for GraphQL so that I can play with it as time allows, but it will not be a priority.
+
+
+## Contributing
+
+Contributions are not being accepted at this time.  But thanks for being interested.  I will open it up for contributions once the first draft is working to my satisfaction.
+
+I want to give a "shout out" to Brandon Share at https://github.com/BrandonShar for providing a working example of the architecture I wanted to use in this project.
+
+He also wrote a couple of articles that provided numerous insights into the framework.  I struggled with numerous configuration issues until I found his GitHub project.
+
+
+## License
+
+The OpenSourceFinancials is open-source software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+The Laravel is open-source software licensed under the [MIT license](https://opensource.org/licenses/MIT).
