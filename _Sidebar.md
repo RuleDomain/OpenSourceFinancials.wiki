@@ -6,6 +6,9 @@
 * [Employees](./Employees)
 * [Purchasing](./Purchasing)
 
+### Configuration
+* [Languages](./Languages)
+
 ### Definitions
 
 ### Database
